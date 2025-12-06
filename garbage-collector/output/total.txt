@@ -1,0 +1,47 @@
+Для initSet.js (i = 1000, j = 100)
+
+## Set
+
+[MEM] rss: 741.80 MB
+[MEM] heap_total: 732.75 MB
+[MEM] heap_used: 686.51 MB
+[MEM] external: 0.00 MB
+[MEM] array_buffers: 0.00 MB
+
+[TIME] initSet time passed: 52122.299 ms
+
+## Weakset
+
+[MEM] rss: 46.74 MB
+[MEM] heap_total: 36.5 MB
+[MEM] heap_used: 8.14 MB
+[MEM] external: 0.00 MB
+[MEM] array_buffers: 0.00 MB
+
+[TIME] initSet time passed: 51046.954 ms
+
+
+
+
+# Для initSet.js (i = 1500, j = 125)
+
+## Set
+
+[MEM] rss: 2026.02 MB
+[MEM] heap_total: 2035 MB
+[MEM] heap_used: 1929.78 MB
+[MEM] external: 0.00 MB
+[MEM] array_buffers: 0.00 MB
+
+[TIME] initSet time passed: 184852.564 ms
+
+## Weakset
+
+[MEM] rss: 54.16 MB
+[MEM] heap_total: 42.5 MB
+[MEM] heap_used: 16.9 MB
+[MEM] external: 0.00 MB
+[MEM] array_buffers: 0.00 MB
+
+    
+[TIME] initSet time passed: 193403.024 ms

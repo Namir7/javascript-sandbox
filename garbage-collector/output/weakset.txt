@@ -1,0 +1,101 @@
+Start script. PID:  152776
+
+progress 0% ...
+
+[MEM] rss: 45.38 MB
+[MEM] heap_total: 5.59 MB
+[MEM] heap_used: 4.64 MB
+[MEM] external: 1.61 MB
+[MEM] array_buffers: 0.01 MB
+    
+
+progress 10% ...
+
+[MEM] rss: 55.75 MB
+[MEM] heap_total: 9.34 MB
+[MEM] heap_used: 6.01 MB
+[MEM] external: 1.61 MB
+[MEM] array_buffers: 0.01 MB
+    
+
+progress 20% ...
+
+[MEM] rss: 61 MB
+[MEM] heap_total: 13.84 MB
+[MEM] heap_used: 6.76 MB
+[MEM] external: 1.61 MB
+[MEM] array_buffers: 0.01 MB
+    
+
+progress 30% ...
+
+[MEM] rss: 69.5 MB
+[MEM] heap_total: 22.59 MB
+[MEM] heap_used: 9.57 MB
+[MEM] external: 1.61 MB
+[MEM] array_buffers: 0.01 MB
+    
+
+progress 40% ...
+
+[MEM] rss: 71 MB
+[MEM] heap_total: 22.84 MB
+[MEM] heap_used: 7.48 MB
+[MEM] external: 1.61 MB
+[MEM] array_buffers: 0.01 MB
+    
+
+progress 50% ...
+
+[MEM] rss: 87.63 MB
+[MEM] heap_total: 39.59 MB
+[MEM] heap_used: 18.94 MB
+[MEM] external: 1.61 MB
+[MEM] array_buffers: 0.01 MB
+    
+1
+progress 60% ...
+
+[MEM] rss: 88.13 MB
+[MEM] heap_total: 39.84 MB
+[MEM] heap_used: 18.93 MB
+[MEM] external: 1.61 MB
+[MEM] array_buffers: 0.01 MB
+    
+
+progress 70% ...
+
+[MEM] rss: 88.63 MB
+[MEM] heap_total: 40.59 MB
+[MEM] heap_used: 8.9 MB
+[MEM] external: 1.61 MB
+[MEM] array_buffers: 0.01 MB
+    
+
+progress 80% ...
+
+[MEM] rss: 91.25 MB
+[MEM] heap_total: 40.84 MB
+[MEM] heap_used: 22.55 MB
+[MEM] external: 1.61 MB
+[MEM] array_buffers: 0.01 MB
+    
+
+progress 90% ...
+
+[MEM] rss: 91.75 MB
+[MEM] heap_total: 41.34 MB
+[MEM] heap_used: 20.65 MB
+[MEM] external: 1.61 MB
+[MEM] array_buffers: 0.01 MB
+    
+
+progress 99% ...
+
+[MEM] rss: 92.12 MB
+[MEM] heap_total: 42.09 MB
+[MEM] heap_used: 12.78 MB
+[MEM] external: 1.61 MB
+[MEM] array_buffers: 0.01 MB
+    
+[TIME] initSet time passed: 51046.954 ms
